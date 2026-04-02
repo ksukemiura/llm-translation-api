@@ -1,8 +1,12 @@
+from dotenv import load_dotenv
 from fastapi import FastAPI
 from openai import OpenAI
 from pydantic import BaseModel
 
 from language import Language
+
+
+load_dotenv()
 
 
 app = FastAPI()
